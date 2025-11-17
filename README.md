@@ -42,19 +42,19 @@ Contains three main options:
 > Replace **YOUR_IMAGE_URL_HERE** with the GitHub raw URL of each screenshot.
 
 ### **🔐 Login Screen**
-![Login](screenshot/app1)
+![Login](/screenshot/app5.jpg)
 
 ### **🏠 Home Screen**
-![Home](YOUR_IMAGE_URL_HERE)
+![Home](/screenshot/app6.jpg)
 
 ### **🔍 Search Places**
-![Search](YOUR_IMAGE_URL_HERE)
+![Search](/screenshot/app4.jpg)
 
 ### **📋 Search Results**
-![Results]()
+![Results](/screenshot/app2.jpg)
 
 ### **🛕 Place Details**
-![Details](YOUR_IMAGE_URL_HERE)
+![Details](/screenshot/app3.jpg)
 
 ### **🗺 3-Day Goa Trip Itinerary**
 ![Itinerary](/screenshot/app1.jpg)
