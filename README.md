@@ -74,5 +74,4 @@ Contains three main options:
 
 ---
 
-## 📂 Project Structure
 👨‍💻 Developed by BAROT MASUM RAJESHBHAI
