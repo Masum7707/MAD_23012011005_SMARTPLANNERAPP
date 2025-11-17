@@ -57,7 +57,7 @@ Contains three main options:
 ![Details](YOUR_IMAGE_URL_HERE)
 
 ### **🗺 3-Day Goa Trip Itinerary**
-![Itinerary](YOUR_IMAGE_URL_HERE)
+![Itinerary](/screenshot/app1.jpg)
 
 ---
 
